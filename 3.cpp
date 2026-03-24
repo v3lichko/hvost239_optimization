@@ -3,6 +3,6 @@
 int main(){
     int k = 1000000;
     while(k--){
-        for i in range;
+        for i in range
     }
 }
